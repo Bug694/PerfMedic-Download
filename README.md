@@ -36,15 +36,21 @@ Questa pagina serve solo a scaricare WinDoc: il codice sorgente non è pubblicat
 
 ### Capire come sta il PC
 
-**Panoramica** mostra CPU, RAM, disco, watt e temperature in tempo reale, e spiega in parole semplici perché il PC è lento in quel momento. **Riepilogo** raccoglie BIOS, RAM, dischi, Windows e driver in una pagina, con cosa va aggiornato.
+**Panoramica** mostra CPU, RAM, disco, watt e temperature in tempo reale, e spiega in parole semplici perché il PC è lento in quel momento. I riquadri si spostano, si ridimensionano e si aggiungono come vuoi. **Riepilogo** raccoglie BIOS, RAM, dischi, Windows e driver in una pagina, con cosa va aggiornato.
 
 ![Riepilogo](immagini/riepilogo.png)
 
-**Potenza** disegna consumi e temperature nel tempo e segna quando la CPU rallenta. **Processi** mostra chi usa CPU e RAM e permette di chiuderlo; i processi di sistema sono protetti.
+**Potenza** disegna consumi e temperature nel tempo e segna quando la CPU rallenta. **Processi** mostra chi usa CPU e RAM, spiega che cosa sta facendo e permette di chiuderlo; i processi di sistema sono protetti.
 
 | Potenza | Processi |
 |---|---|
 | ![Potenza](immagini/potenza.png) | ![Processi](immagini/processi.png) |
+
+**Log** scrive ora per ora i rallentamenti, i valori anomali e quanto hanno lavorato le app. Il widget **Perché il PC è lento** lo dice direttamente sulla scrivania.
+
+| Log | Widget Perché il PC è lento |
+|---|---|
+| ![Log](immagini/log.png) | ![Widget Perché il PC è lento](immagini/widget-lento.png) |
 
 ### Giocare
 
@@ -52,7 +58,7 @@ Questa pagina serve solo a scaricare WinDoc: il codice sorgente non è pubblicat
 
 ![Overlay](immagini/overlay.png)
 
-**Monitor** ha quadranti e grafici, e registra le prestazioni di una partita in un file CSV con `Ctrl+Alt+R`. **Widget** tiene i valori che scegli sulla scrivania.
+**Monitor** ha quadranti e grafici per tutti i sensori. **Widget** tiene i valori che scegli sulla scrivania.
 
 | Monitor | Widget |
 |---|---|
@@ -62,7 +68,7 @@ Puoi anche ricevere un avviso a comparsa quando CPU, GPU o un altro sensore supe
 
 ### Liberare spazio e risorse
 
-**Disco** trova i file più pesanti e quelli inutili: un clic li sposta nel Cestino e Annulla li rimette al loro posto. Pulisce anche cache e file temporanei. **Avvio e servizi** mostra cosa parte da solo e permette di disattivarlo e riattivarlo.
+**Disco** trova i file più pesanti e quelli inutili: un clic li sposta nel Cestino e Annulla li rimette al loro posto. La mappa dello spazio mostra quanto occupa ogni cartella. Pulisce anche cache e file temporanei. **Avvio e servizi** mostra cosa parte da solo e permette di disattivarlo e riattivarlo.
 
 | Disco | Avvio e servizi |
 |---|---|
@@ -70,7 +76,7 @@ Puoi anche ricevere un avviso a comparsa quando CPU, GPU o un altro sensore supe
 
 ### Riparare e aggiornare
 
-**Correzione** cerca i problemi del PC e del terminale senza toccare nulla, e corregge solo quando premi il pulsante. Tiene l'elenco di ciò che WinDoc ha cambiato e permette di rimettere molte modifiche com'erano. **Driver** confronta quelli di NVIDIA e AMD con l'ultima versione ufficiale e segnala le periferiche con problemi.
+**Correzione** cerca i problemi del PC e del terminale senza toccare nulla, e corregge solo quando premi il pulsante. Tiene l'elenco di ciò che WinDoc ha cambiato e permette di rimettere molte modifiche com'erano. **Driver** confronta quelli di NVIDIA e AMD con l'ultima versione ufficiale e segnala le periferiche con problemi. Ci sono anche la misura della connessione, chi tiene sveglio il PC e il riavvio dell'audio.
 
 | Correzione | Driver |
 |---|---|
@@ -86,6 +92,20 @@ Puoi anche ricevere un avviso a comparsa quando CPU, GPU o un altro sensore supe
 
 ![Illuminazione](immagini/illuminazione.png)
 
+## WinDoc Pro
+
+Quasi tutto è gratis. Pro è per chi gioca e misura le prestazioni: si prova gratis per 30 giorni, senza registrarsi, poi serve una chiave che si compra su [Ko-fi](https://ko-fi.com/s/41860c084b).
+
+| Gratis | Pro |
+|---|---|
+| Panoramica, Riepilogo, Monitor, Processi, Potenza, Log | Registrazione delle prestazioni, con FPS medi, 1% e 0,1% più bassi e CSV |
+| Correzione, Disco, Driver, Avvio e servizi | Registrazione automatica di ogni partita, confronto e storia di ogni gioco |
+| Overlay, widget, luci, Pubblicità, Personalizza | Profili dell'overlay, anche collegati a un gioco |
+| 2 avvisi a comparsa | Fino a 30 avvisi a comparsa |
+| Modalità Turbo, da premere quando serve | Modalità gioco automatica, che poi rimette tutto com'era |
+
+La chiave vale su un PC alla volta e si può spostare fino a 3 volte in 30 giorni. Con la chiave serve internet almeno una volta ogni 7 giorni.
+
 ## Da sapere
 
 - **Conferma di Windows all'avvio:** watt e temperatura della CPU e FPS dei giochi si leggono solo da amministratore, tramite il driver [PawnIO](https://pawnio.eu). Se rispondi No, WinDoc funziona senza quei dati.
@@ -97,7 +117,14 @@ Puoi anche ricevere un avviso a comparsa quando CPU, GPU o un altro sensore supe
 
 ## Privacy
 
-WinDoc non ha pubblicità né statistiche di utilizzo. Si collega a internet solo per cercare aggiornamenti, driver e BIOS: a GitHub, NVIDIA, AMD, Windows Update e ASUS. A NVIDIA arrivano il modello della scheda video e la versione di Windows, ad ASUS il modello della scheda madre. L'elenco degli errori resta sul PC.
+WinDoc non ha pubblicità né statistiche di utilizzo. Si collega a internet solo in questi casi:
+
+- **Aggiornamenti:** a GitHub, quando premi il pulsante, o una volta al giorno se accendi l'avviso.
+- **Driver e BIOS:** ai siti di NVIDIA, AMD e ASUS e a Windows Update, quando premi Controlla aggiornamenti. A NVIDIA arrivano il modello della scheda video e la versione di Windows, ad ASUS il modello della scheda madre.
+- **Misura della connessione:** ai server di Cloudflare, quando premi Misura. Scambia dati vuoti.
+- **WinDoc Pro:** solo se avvii la prova o inserisci una chiave, al server delle chiavi arrivano la chiave e un codice ricavato dalla scheda madre (un'impronta SHA-256). Il server li conserva con le date, per riconoscere il PC anche dopo aver reinstallato Windows. Non riceve nome o email.
+
+Log ed errori restano sul PC. I log contengono i nomi delle app aperte, non i titoli delle finestre o i file.
 
 ## Componenti di terze parti
 
