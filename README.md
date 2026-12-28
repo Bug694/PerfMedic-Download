@@ -1,21 +1,23 @@
-<p align="center"><img src="immagini/icona.png" width="110" alt="Icona di WinDoc"></p>
-<h1 align="center">WinDoc</h1>
+<p align="center"><img src="immagini/icona.png" width="110" alt="Icona di PerfMedic"></p>
+<h1 align="center">PerfMedic</h1>
 <p align="center"><b>Ti dice perché il PC è lento e ti aiuta a sistemarlo.</b><br>
 Temperature, consumi, giochi, disco, driver e riparazioni in un solo programma.<br>
 Per Windows 10 e 11, in italiano e in inglese.</p>
 <p align="center"><b><a href="../../releases/latest">Scarica l'ultima versione</a></b></p>
 
-![La Panoramica di WinDoc: consumi, temperature e stato del PC](immagini/panoramica.png)
+![La Panoramica di PerfMedic: consumi, temperature e stato del PC](immagini/panoramica.png)
 
-*WinDoc is a dashboard for Windows 10 and 11 that explains why your PC is slow and helps you fix it: live sensors, in-game overlay, disk cleanup and drivers for free; repairs, desktop widgets and game recording with WinDoc Pro (30-day free trial). Switch to English with the button at the top right.*
+*PerfMedic (formerly WinDoc) is a dashboard for Windows 10 and 11 that explains why your PC is slow and helps you fix it: live sensors, in-game overlay, disk cleanup and drivers for free; repairs, desktop widgets and game recording with PerfMedic Pro (30-day free trial). Switch to English with the button at the top right.*
+
+> **PerfMedic è il nuovo nome di WinDoc**, dalla versione 3.14. Chiavi, prova e impostazioni [restano valide](#domande-frequenti).
 
 > Le immagini sono prese in modalità demo: nomi, file e numeri sono di esempio.
 
-**In questa pagina:** [In breve](#in-breve) · [Scarica e avvia](#scarica-e-avvia) · [Cosa fa, pagina per pagina](#cosa-fa-pagina-per-pagina) · [WinDoc Pro](#windoc-pro) · [Domande frequenti](#domande-frequenti) · [Privacy](#privacy)
+**In questa pagina:** [In breve](#in-breve) · [Scarica e avvia](#scarica-e-avvia) · [Cosa fa, pagina per pagina](#cosa-fa-pagina-per-pagina) · [PerfMedic Pro](#perfmedic-pro) · [Domande frequenti](#domande-frequenti) · [Privacy](#privacy)
 
 ## In breve
 
-| Se vuoi… | WinDoc… | |
+| Se vuoi… | PerfMedic… | |
 |---|---|---|
 | capire perché il PC è lento | lo spiega in parole semplici e dice quale app lo tiene occupato | Gratis |
 | controllare temperature e consumi | li mostra in tempo reale, con grafici e valori vicino all'orologio | Gratis |
@@ -29,17 +31,17 @@ Per Windows 10 e 11, in italiano e in inglese.</p>
 
 ## Scarica e avvia
 
-1. Dalla pagina [Releases](../../releases/latest) scarica `WinDoc-…-Portable.zip`.
+1. Dalla pagina [Releases](../../releases/latest) scarica `PerfMedic-…-Portable.zip`.
 2. Estrai lo zip in una cartella tua, per esempio in Documenti.
-3. Apri `WinDoc.exe`. Non c'è niente da installare: impostazioni e dati restano nella cartella `dati` accanto al programma.
-4. Se ti serve la temperatura della CPU, WinDoc propone il driver gratuito [PawnIO](https://pawnio.eu) con un pulsante.
+3. Apri `PerfMedic.exe`. Non c'è niente da installare: impostazioni e dati restano nella cartella `dati` accanto al programma.
+4. Se ti serve la temperatura della CPU, PerfMedic propone il driver gratuito [PawnIO](https://pawnio.eu) con un pulsante.
 
 **Requisiti:** Windows 10 (1809 o successivo) o Windows 11 a 64 bit. .NET è già incluso. Serve [WebView2](https://aka.ms/webview2), già presente su Windows 11 e su quasi tutti i Windows 10.
 
 **Controllo del file:** l'impronta SHA-256 è scritta nella pagina di ogni versione. Con questo comando, dato nella cartella del download, deve uscire la stessa:
 
 ```powershell
-Get-FileHash .\WinDoc-*-Portable.zip
+Get-FileHash .\PerfMedic-*-Portable.zip
 ```
 
 ## Cosa fa, pagina per pagina
@@ -112,11 +114,11 @@ Sotto trovi i file inutili, come vecchi programmi di installazione e scaricament
 
 ### Manutenzione
 
-**Correzione** `Pro` cerca i problemi di Windows, del terminale, della rete e dei dischi. La ricerca guarda soltanto: WinDoc cambia qualcosa solo quando premi un pulsante.
+**Correzione** `Pro` cerca i problemi di Windows, del terminale, della rete e dei dischi. La ricerca guarda soltanto: PerfMedic cambia qualcosa solo quando premi un pulsante.
 
 - **Riparazioni di Windows:** file di sistema (DISM e SFC), errori del disco (CHKDSK), Windows Update, rete, cache DNS, Microsoft Store, icone ed Esplora file. Prima puoi creare un punto di ripristino.
 - **Strumenti:** misura la connessione, dice chi tiene sveglio il PC e riavvia l'audio se non si sente più niente.
-- **Cosa ha cambiato WinDoc:** l'elenco delle modifiche fatte. Dove è possibile, **Rimetti com'era** le annulla. Questa parte è gratis.
+- **Cosa ha cambiato PerfMedic:** l'elenco delle modifiche fatte. Dove è possibile, **Rimetti com'era** le annulla. Questa parte è gratis.
 
 | Problemi e riparazioni | Strumenti e modifiche |
 |---|---|
@@ -142,9 +144,9 @@ Sotto trovi i file inutili, come vecchi programmi di installazione e scaricament
 - **Vicino all'orologio:** fino a quattro valori sempre visibili, anche con la finestra chiusa.
 - **Modalità Turbo:** spegne il risparmio energetico, tiene il PC sveglio e chiude le app che scegli.
 
-## WinDoc Pro
+## PerfMedic Pro
 
-Pro è per chi vuole riparare Windows da WinDoc, tenere i valori sulla scrivania e misurare i giochi. Nell'app le pagine Pro hanno un'etichetta accanto al nome.
+Pro è per chi vuole riparare Windows da PerfMedic, tenere i valori sulla scrivania e misurare i giochi. Nell'app le pagine Pro hanno un'etichetta accanto al nome.
 
 **Si prova gratis per 30 giorni, senza registrarsi:** in Impostazioni premi *Prova gratis 30 giorni*. Poi serve una chiave, che si compra su [Ko-fi](https://ko-fi.com/s/41860c084b) e si incolla nella stessa pagina.
 
@@ -154,7 +156,7 @@ Pro è per chi vuole riparare Windows da WinDoc, tenere i valori sulla scrivania
 | Overlay in gioco | ✓ | ✓ |
 | Disco, Driver, Avvio e servizi | ✓ | ✓ |
 | Illuminazione, Pubblicità, Personalizza, modalità Turbo | ✓ | ✓ |
-| Annullare le modifiche fatte da WinDoc | ✓ | ✓ |
+| Annullare le modifiche fatte da PerfMedic | ✓ | ✓ |
 | Avvisi a comparsa | 2 | 30 |
 | **Correzione:** ricerca dei problemi, riparazioni e strumenti | | ✓ |
 | **Widget** sulla scrivania, compreso Perché il PC è lento | | ✓ |
@@ -168,10 +170,10 @@ La chiave vale su un PC alla volta e si può spostare fino a 3 volte in 30 giorn
 ## Domande frequenti
 
 **Windows dice che ha protetto il PC. È normale?**
-Sì. WinDoc non ha una firma digitale a pagamento, quindi al primo avvio SmartScreen può mostrare un avviso. Prima di aprirlo puoi [controllare l'impronta](#scarica-e-avvia) del file.
+Sì. PerfMedic non ha una firma digitale a pagamento, quindi al primo avvio SmartScreen può mostrare un avviso. Prima di aprirlo puoi [controllare l'impronta](#scarica-e-avvia) del file.
 
 **Perché all'avvio chiede una conferma?**
-Watt e temperatura della CPU e FPS dei giochi si leggono solo da amministratore. Se rispondi No, WinDoc funziona senza quei dati.
+Watt e temperatura della CPU e FPS dei giochi si leggono solo da amministratore. Se rispondi No, PerfMedic funziona senza quei dati.
 
 **Non vedo l'overlay nel gioco.**
 Si vede nei giochi in finestra o a schermo intero senza bordi, non in quelli a schermo intero esclusivo. Se il gioco non viene riconosciuto, aggiungilo dalla pagina Overlay.
@@ -185,24 +187,27 @@ I file che scegli in Disco vanno nel Cestino, quindi li puoi recuperare. Cache e
 **Aggiorna il BIOS o cambia la velocità delle ventole?**
 No. Per il BIOS ASUS dice se c'è una versione nuova, per gli altri produttori apre il loro sito. Delle ventole mostra solo i giri.
 
+**Usavo WinDoc. Cosa devo fare?**
+PerfMedic è lo stesso programma con un nome nuovo. Estrai lo zip, esci da WinDoc e copia la sua cartella `dati` accanto a `PerfMedic.exe`: ritrovi impostazioni, prova e chiave. Le chiavi cominciano ancora con `WINDOC-PRO` e valgono tutte.
+
 **Come lo aggiorno?**
-Scarica lo zip nuovo, esci da WinDoc ed estrai i file sopra quelli vecchi. Tieni la cartella `dati`: contiene le tue impostazioni.
+Scarica lo zip nuovo, esci da PerfMedic ed estrai i file sopra quelli vecchi. Tieni la cartella `dati`: contiene le tue impostazioni.
 
 **Come lo chiudo del tutto?**
-Chiudendo la finestra WinDoc resta vicino all'orologio. Tasto destro sull'icona, Esci da WinDoc.
+Chiudendo la finestra PerfMedic resta vicino all'orologio. Tasto destro sull'icona, Esci da PerfMedic.
 
 **Dov'è il codice?**
-Non è pubblicato: questa pagina serve solo a scaricare WinDoc. Scaricalo solo da qui.
+Non è pubblicato: questa pagina serve solo a scaricare PerfMedic. Scaricalo solo da qui.
 
 ## Privacy
 
-WinDoc non ha pubblicità né statistiche di utilizzo. Si collega a internet solo in questi casi:
+PerfMedic non ha pubblicità né statistiche di utilizzo. Si collega a internet solo in questi casi:
 
 - **Aggiornamenti:** a GitHub, quando premi il pulsante, o una volta al giorno se accendi l'avviso.
 - **Driver e BIOS:** ai siti di NVIDIA, AMD e ASUS e a Windows Update, quando premi Controlla aggiornamenti. A NVIDIA arrivano il modello della scheda video e la versione di Windows, ad ASUS il modello della scheda madre.
 - **PawnIO:** quando premi Installa, tramite winget, lo strumento di Windows per scaricare i programmi.
 - **Misura della connessione:** ai server di Cloudflare, quando premi Misura. Scambia dati vuoti.
-- **WinDoc Pro:** solo se avvii la prova o inserisci una chiave, al server delle chiavi arrivano la chiave e un codice ricavato dalla scheda madre (un'impronta SHA-256). Il server li conserva con le date, per riconoscere il PC anche dopo aver reinstallato Windows. Non riceve nome o email.
+- **PerfMedic Pro:** solo se avvii la prova o inserisci una chiave, al server delle chiavi arrivano la chiave e un codice ricavato dalla scheda madre (un'impronta SHA-256). Il server li conserva con le date, per riconoscere il PC anche dopo aver reinstallato Windows. Non riceve nome o email.
 
 Log ed errori restano sul PC. I log contengono i nomi delle app aperte, non i titoli delle finestre o i file.
 
@@ -215,4 +220,4 @@ Log ed errori restano sul PC. I log contengono i nomi delle app aperte, non i ti
 | [WebView2](https://aka.ms/webview2) | Microsoft |
 | [PawnIO](https://github.com/namazso/PawnIO), non incluso: si scarica su richiesta | GPL-2.0 |
 
-I marchi citati appartengono ai rispettivi proprietari. WinDoc non è collegato a loro.
+I marchi citati appartengono ai rispettivi proprietari. PerfMedic non è collegato a loro.
