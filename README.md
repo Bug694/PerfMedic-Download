@@ -31,17 +31,23 @@ Per Windows 10 e 11, in italiano e in inglese.</p>
 
 ## Scarica e avvia
 
-1. Dalla pagina [Releases](../../releases/latest) scarica `PerfMedic-…-Portable.zip`.
-2. Estrai lo zip in una cartella tua, per esempio in Documenti.
-3. Apri `PerfMedic.exe`. Non c'è niente da installare: impostazioni e dati restano nella cartella `dati` accanto al programma.
-4. Se ti serve la temperatura della CPU, PerfMedic propone il driver gratuito [PawnIO](https://pawnio.eu) con un pulsante.
+Dalla pagina [Releases](../../releases/latest) scarica uno dei due file. Il programma è lo stesso.
 
-**Requisiti:** Windows 10 (1809 o successivo) o Windows 11 a 64 bit. .NET è già incluso. Serve [WebView2](https://aka.ms/webview2), già presente su Windows 11 e su quasi tutti i Windows 10.
+| File | Quando sceglierlo |
+|---|---|
+| `PerfMedic-…-Setup.exe` | Vuoi installarlo: crea le icone, aggiunge quello che manca e poi si aggiorna da solo quando glielo chiedi |
+| `PerfMedic-…-Portable.zip` | Non vuoi installare niente: sta tutto in una cartella |
+
+**Con l'installer:** apri `PerfMedic-…-Setup.exe`, conferma la richiesta di Windows e segui i passaggi. Se vuoi la temperatura della CPU, lascia la spunta sul driver gratuito [PawnIO](https://pawnio.eu).
+
+**Con lo zip:** estrailo in una cartella tua, per esempio in Documenti, e apri `PerfMedic.exe`. Impostazioni e dati restano nella cartella `dati` accanto al programma. Se ti serve la temperatura della CPU, PerfMedic propone PawnIO con un pulsante.
+
+**Requisiti:** Windows 10 (1809 o successivo) o Windows 11 a 64 bit. .NET è già incluso. Serve [WebView2](https://aka.ms/webview2), già presente su Windows 11 e su quasi tutti i Windows 10; se manca, l'installer lo aggiunge.
 
 **Controllo del file:** l'impronta SHA-256 è scritta nella pagina di ogni versione. Con questo comando, dato nella cartella del download, deve uscire la stessa:
 
 ```powershell
-Get-FileHash .\PerfMedic-*-Portable.zip
+Get-FileHash .\PerfMedic-*
 ```
 
 ## Cosa fa, pagina per pagina
@@ -188,10 +194,10 @@ I file che scegli in Disco vanno nel Cestino, quindi li puoi recuperare. Cache e
 No. Per il BIOS ASUS dice se c'è una versione nuova, per gli altri produttori apre il loro sito. Delle ventole mostra solo i giri.
 
 **Usavo WinDoc. Cosa devo fare?**
-PerfMedic è lo stesso programma con un nome nuovo. Estrai lo zip, esci da WinDoc e copia la sua cartella `dati` accanto a `PerfMedic.exe`: ritrovi impostazioni, prova e chiave. Le chiavi cominciano ancora con `WINDOC-PRO` e valgono tutte.
+PerfMedic è lo stesso programma con un nome nuovo. Se WinDoc era installato, esci da WinDoc e apri `PerfMedic-…-Setup.exe`: lo sostituisce e tiene le impostazioni. Se usavi lo zip, estrai quello nuovo, esci da WinDoc e copia la sua cartella `dati` accanto a `PerfMedic.exe`: ritrovi impostazioni, prova e chiave. Le chiavi cominciano ancora con `WINDOC-PRO` e valgono tutte.
 
 **Come lo aggiorno?**
-Scarica lo zip nuovo, esci da PerfMedic ed estrai i file sopra quelli vecchi. Tieni la cartella `dati`: contiene le tue impostazioni.
+Se l'hai installato, in Impostazioni, Installazione premi Cerca aggiornamenti. Se usi lo zip, scarica quello nuovo, esci da PerfMedic ed estrai i file sopra quelli vecchi. Tieni la cartella `dati`: contiene le tue impostazioni.
 
 **Come lo chiudo del tutto?**
 Chiudendo la finestra PerfMedic resta vicino all'orologio. Tasto destro sull'icona, Esci da PerfMedic.
@@ -205,7 +211,8 @@ PerfMedic non ha pubblicità né statistiche di utilizzo. Si collega a internet 
 
 - **Aggiornamenti:** a GitHub, quando premi il pulsante, o una volta al giorno se accendi l'avviso.
 - **Driver e BIOS:** ai siti di NVIDIA, AMD e ASUS e a Windows Update, quando premi Controlla aggiornamenti. A NVIDIA arrivano il modello della scheda video e la versione di Windows, ad ASUS il modello della scheda madre.
-- **PawnIO:** quando premi Installa, tramite winget, lo strumento di Windows per scaricare i programmi.
+- **PawnIO:** quando premi Installa nel programma, tramite winget, lo strumento di Windows per scaricare i programmi.
+- **WebView2:** se manca, l'installer lo scarica da Microsoft.
 - **Misura della connessione:** ai server di Cloudflare, quando premi Misura. Scambia dati vuoti.
 - **PerfMedic Pro:** solo se avvii la prova o inserisci una chiave, al server delle chiavi arrivano la chiave e un codice ricavato dalla scheda madre (un'impronta SHA-256). Il server li conserva con le date, per riconoscere il PC anche dopo aver reinstallato Windows. Non riceve nome o email.
 
@@ -218,6 +225,6 @@ Log ed errori restano sul PC. I log contengono i nomi delle app aperte, non i ti
 | [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 0.9.6 | MPL-2.0 |
 | [.NET 10 e System.Management](https://github.com/dotnet) | MIT |
 | [WebView2](https://aka.ms/webview2) | Microsoft |
-| [PawnIO](https://github.com/namazso/PawnIO), non incluso: si scarica su richiesta | GPL-2.0 |
+| [PawnIO](https://github.com/namazso/PawnIO), incluso solo nell'installer, che lo propone | GPL-2.0 |
 
 I marchi citati appartengono ai rispettivi proprietari. PerfMedic non è collegato a loro.
