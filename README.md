@@ -23,7 +23,7 @@ Per Windows 10 e 11, in italiano e in inglese.</p>
 | controllare temperature e consumi | li mostra in tempo reale, con grafici e valori vicino all'orologio | Gratis |
 | vedere gli FPS mentre giochi | li mette sopra il gioco, con risoluzione e V-Sync | Gratis |
 | liberare spazio | disegna cosa occupa il disco e sposta i file nel Cestino | Gratis |
-| avere driver aggiornati | li confronta con le ultime versioni ufficiali | Gratis |
+| avere driver aggiornati | li confronta con le ultime versioni ufficiali, insieme ai programmi dei produttori | Gratis |
 | togliere la pubblicità da Windows | la spegne con un interruttore, che puoi sempre riaccendere | Gratis |
 | riparare Windows | cerca i problemi e li corregge quando premi il pulsante | **Pro** |
 | avere i valori sulla scrivania | li mostra in un widget, e un altro dice perché il PC è lento | **Pro** |
@@ -123,7 +123,7 @@ Sotto trovi i file inutili, come vecchi programmi di installazione e scaricament
 |---|---|
 | ![Correzione: problemi trovati e riparazioni](immagini/correzione.png) | ![Strumenti ed elenco delle modifiche](immagini/strumenti.png) |
 
-**Driver** confronta quelli di NVIDIA e AMD con l'ultima versione ufficiale, cerca gli altri con Windows Update e mostra le periferiche con problemi. **Avvio e servizi** elenca cosa parte insieme a Windows, da spegnere e riaccendere, e segnala i servizi che hanno un nome da Windows ma non sono firmati da Microsoft.
+**Driver** confronta quelli di NVIDIA e AMD con l'ultima versione ufficiale, cerca gli altri con Windows Update e mostra le periferiche con problemi. In un solo elenco trovi anche i programmi dei produttori, come Samsung Magician, Armoury Crate, MSI Center e NZXT CAM: dice se c'è una versione nuova, li apre con un clic e consiglia quelli adatti al tuo PC. Per le schede madri ASUS confronta rete, Wi-Fi, audio e Bluetooth; per gli SSD Samsung e Crucial il firmware. Se il confronto non è sicuro, non segnala niente. **Avvio e servizi** elenca cosa parte insieme a Windows, da spegnere e riaccendere, e segnala i servizi che hanno un nome da Windows ma non sono firmati da Microsoft.
 
 | Driver | Avvio e servizi |
 |---|---|
@@ -187,7 +187,7 @@ I file che scegli in Disco vanno nel Cestino, quindi li puoi recuperare. Cache e
 No. Per il BIOS ASUS dice se c'è una versione nuova, per gli altri produttori apre il loro sito. Delle ventole mostra solo i giri.
 
 **Usavo WinDoc. Cosa devo fare?**
-PerfMedic è lo stesso programma con un nome nuovo. Se usavi lo zip, estrai quello nuovo, esci da WinDoc e copia la sua cartella `dati` accanto a `PerfMedic.exe`: ritrovi impostazioni, prova e chiave. Le chiavi cominciano ancora con `WINDOC-PRO` e valgono tutte.
+PerfMedic è lo stesso programma con un nome nuovo. Se usavi lo zip, estrai quello nuovo, esci da WinDoc e copia la sua cartella `dati` accanto a `PerfMedic.exe`: ritrovi impostazioni, prova e chiave. Le chiavi che cominciano con `WINDOC-PRO` valgono tutte.
 
 **Come lo aggiorno?**
 Scarica lo zip nuovo, esci da PerfMedic ed estrai i file sopra quelli vecchi. Tieni la cartella `dati`: contiene le tue impostazioni.
@@ -203,7 +203,7 @@ Non è pubblicato: questa pagina serve solo a scaricare PerfMedic. Scaricalo sol
 PerfMedic non ha pubblicità né statistiche di utilizzo. Si collega a internet solo in questi casi:
 
 - **Aggiornamenti:** a GitHub, quando premi il pulsante, o una volta al giorno se accendi l'avviso.
-- **Driver e BIOS:** ai siti di NVIDIA, AMD e ASUS e a Windows Update, quando premi Controlla aggiornamenti. A NVIDIA arrivano il modello della scheda video e la versione di Windows, ad ASUS il modello della scheda madre.
+- **Driver e BIOS:** ai siti di NVIDIA, AMD e ASUS, a winget (il catalogo di Microsoft) e a Windows Update, quando premi Controlla aggiornamenti. A NVIDIA arrivano il modello della scheda video e la versione di Windows, ad ASUS il modello della scheda madre e se Windows è 10 o 11.
 - **PawnIO:** quando premi Installa nel programma, tramite winget, lo strumento di Windows per scaricare i programmi.
 - **WebView2:** PerfMedic usa il componente di Microsoft già presente in Windows; se manca, lo scarichi tu dal sito di Microsoft.
 - **Misura della connessione:** ai server di Cloudflare, quando premi Misura. Scambia dati vuoti.
